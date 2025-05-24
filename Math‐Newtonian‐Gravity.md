@@ -2,6 +2,8 @@
 
 This section outlines the classical Newtonian model for gravitational force, which forms the basis for gravitational interactions in the engine.
 
+---
+
 ## Gravitational Force Equation
 
 > **Note:** This force must be computed for every unique pair of objects in the system. A naïve implementation will result in a time complexity of approximately $O(N^2)$, where $N$ is the number of bodies in the simulation.
@@ -60,6 +62,8 @@ Where:
 - $m_1$, $m_2$ are the masses of the two bodies.
 - $r$ is the scalar distance between the centers of mass of the objects.
 - $x_n$, $y_n$, $z_n$ are the _Cartesian_ coordinates of the center of mass of object $n$.
+
+---
 
 ## Matrix Derivations
 
@@ -158,5 +162,7 @@ $$
 
 Where:
 - $x_{1 \times N}$, $x_{1 \times N}$, $x_{1 \times N}$ are $1 \times N$ matrices of the _Cartesian_ coordinates of the center of mass of all objects.
+
+---
 
 Back to [Newtonian Overview](Math‐Newtonian).
