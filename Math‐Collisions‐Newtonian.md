@@ -74,6 +74,39 @@ Accurately enforcing momentum conservation is essential for physical realism and
 
 ---
 
+## Elastic Collisions
+
+An elastic collision is a collision in which two bodies collide and the total kinetic energy of the two bodies remains the same. In an ideal, perfectly elastic collision, there is no net loss of kinetic energy into other forms such as heat, noise, or potential energy.
+
+For one-dimension, this can be expressed by:
+
+$$
+m_A v_{A1} + m_B v_{B1} = m_A v_{A2} + m_B v_{B2}
+$$
+
+Where:
+- $m_x$ is the mass of $x$ object
+- $v_{x1}$ is the initial velocity of $x$ object
+- $v_{x2}$ is the final velocity of $x$ object
+
+Likewise, the conservation of the total kinetic energy is expressed by:
+
+$$
+\frac{1}{2} m_A v^2_{A1} + \frac{1}{2} m_B v^2_{B1} = \frac{1}{2} m_A v^2_{A2} + \frac{1}{2} m_B v^2_{B2}
+$$
+
+These equations can then be solved for the $v_2$ values to get the new velocity after collision using known $v_1$ values as follows:
+
+$$
+v_{A2} = \frac{m_A - m_B}{m_A + m_B} v_{A1} + \frac{2 m_B}{m_A + m_B} v_{B1}
+$$
+
+$$
+v_{B2} = \frac{2 m_A}{m_A + m_B} v_{A1} + \frac{m_B - m_A}{m_A + m_B} v_{B1}
+$$
+
+---
+
 **Related Pages**
 
 - [Collisions Overview](Math-Collisions)
