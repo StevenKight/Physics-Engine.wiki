@@ -18,7 +18,7 @@ Where:
 
 By Newton's third law, the force on object 2 from object 1 is equal in magnitude and opposite in direction to $F_{12}$.
 
-## Distance Calculation
+### Distance Calculation
 
 The scalar distance $r$ between two bodies is calculated from their positions in 3D space:
 
@@ -30,7 +30,7 @@ Where:
 - $x_n$, $y_n$, $z_n$ are the _Cartesian_ coordinates of the center of mass of object $n$.
 - This is the _Euclidean_ distance between the positions of the two bodies.
 
-## Scalar Final Form
+### Scalar Final Form
 
 Thus, by combining the two above equations into a single equations to calculate the gravity between two bodies can be stated as:
 
@@ -45,7 +45,7 @@ Where:
 - $r$ is the scalar distance between the centers of mass of the objects.
 - $x_n$, $y_n$, $z_n$ are the _Cartesian_ coordinates of the center of mass of object $n$.
 
-## Multi-Body Case
+### Multi-Body Case
 
 In the case of more than two bodies as discussed above, to calculate the force on a single object, a computation must be done for the force between the object and every other object then sum all the resulting forces together:
 
