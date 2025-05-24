@@ -4,7 +4,7 @@
 
 ## Mathematical Foundations
 [Math Overview](Math-Index)
-- _(Page to be added: Math-Newtonian-Matrix)_
+- [Newtonian Physics](Math-Newtonian)
 - _(Page to be added: Math-Forces)_
 - _(Page to be added: Math-Collisions)_
 - _(Page to be added: Math-Numerics)_
