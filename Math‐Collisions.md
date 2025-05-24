@@ -31,4 +31,4 @@ The Newtonian section will be implemented first to provide a working baseline. M
 
 All formulations are being developed with GPU parallelism and matrix representation in mind. Derivations are done from first principles, with numerical considerations discussed throughout.
 
-Return to the [Math Index](Math-Index)
+Return to the [Math Index](Math‐Index).
