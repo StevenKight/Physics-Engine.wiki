@@ -40,7 +40,7 @@ Newton’s Third Law states that for every action, there is an equal and opposit
 
 This principle can be expressed simply as:
 
-> If object 1 exerts a force $\vec{F}_{12}$ on object 2, then object 2 simultaneously exerts a force $\vec{F}_{21} = -\vec{F}_{12}$ on object 1.
+> If object 1 exerts a force on object 2, then object 2 simultaneously exerts an equal and opposite force on object 1.
 
 ### Relevance to Collision Simulation
 
