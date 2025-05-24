@@ -8,7 +8,7 @@ All derivations will be constructed from first principles and restructured where
 
 ## Later implementations and derivations to come
 
-## Related Pages
+# Related Pages
 
-- [Collisions Overview](Math‐Collisions).
-- [Newtonian Overview](Math‐Newtonian).
+- [Collisions Overview](Math‐Collisions)
+- [Newtonian Overview](Math‐Newtonian)
