@@ -11,8 +11,6 @@
 - [Collisions](Math‐Collisions)
    - [Newtonian](Math‐Collisions-Newtonian)
    - _(Page to be added: Math-Collisions-Modern)_
-- _(Page to be added: Math-Numerics)_
-- _(Page to be added: Math-Matrix-Techniques)_
 - TBD
 
 ## Code and Implementation
@@ -21,5 +19,4 @@
 - _(Page to be added: Code-CUDA)_
 - _(Page to be added: Code-Fortran)_
 - _(Page to be added: Code-Performance)_
-- _(Page to be added: Code-Future)_
 - TBD
