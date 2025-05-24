@@ -6,8 +6,7 @@
 [Math Overview](Math-Index)
 - [Newtonian Physics](Math-Newtonian)
    - [Newtonian Gravity](Math‐Newtonian‐Gravity)
-   - _(Page to be added: Math-Newtonian-Net-Forces)_
-   - _(Page to be added: Math-Newtonian-Rigid-Body)_
+   - _(Page to be added: Math-Newtonian-Net-Forces)
    - TBD
 - [Collisions](Math‐Collisions)
    - [Newtonian](Math‐Collisions-Newtonian)
