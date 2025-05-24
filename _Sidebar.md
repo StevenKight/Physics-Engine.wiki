@@ -9,7 +9,7 @@
    - _(Page to be added: Math-Newtonian-Net-Forces)
    - TBD
 - [Collisions](Math‐Collisions)
-   - [Newtonian](Math‐Collisions-Newtonian)
+   - [Newtonian](Math‐Collisions‐Newtonian)
    - [Modern](Math-Collisions-Modern)
 - TBD
 
