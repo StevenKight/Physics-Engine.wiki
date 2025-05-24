@@ -9,9 +9,9 @@
    - _(Page to be added: Math-Newtonian-Net-Forces)_
    - _(Page to be added: Math-Newtonian-Rigid-Body)_
    - TBD
-- [Collisions](Math-Collisions)
-   - _(Page to be added: Math-Newtonian-Collisions)_
-   - _(Page to be added: Math-Modern-Collisions)_
+- [Collisions](Math‐Collisions)
+   - _(Page to be added: Math‐Collisions-Newtonian)_
+   - _(Page to be added: Math-Collisions-Modern)_
 - _(Page to be added: Math-Numerics)_
 - _(Page to be added: Math-Matrix-Techniques)_
 - TBD
