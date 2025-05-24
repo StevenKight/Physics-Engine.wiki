@@ -50,6 +50,4 @@ Once the Newtonian base is fully implemented and validated, components may be gr
 - Hamiltonian and symplectic formulations
 - Tensor-based formulations for continuum mechanics
 
-## Related Pages
-
-- [Math Index](Math-Index)
+Back to [Math Index](Math‐Index).
