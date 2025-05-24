@@ -8,21 +8,7 @@ All derivations in this section will be constructed from first principles and, w
 
 ---
 
-## Topics Covered
-
-### Newton’s Third Law of Motion
-
-A fundamental principle of classical mechanics, Newton’s third law governs the mutual interaction of colliding bodies. During a collision, each object exerts an equal and opposite force on the other. This reciprocal force exchange is foundational to both analytical and numerical formulations of collision response.
-
-This principle will underpin all impulse-based derivations and is crucial for ensuring physical consistency in simulation.
-
-### Conservation of Momentum
-
-In the absence of external forces, the total linear momentum of a closed system remains constant through a collision. This law is central to all Newtonian collision models, and it provides the basis for deriving post-collision velocities in both elastic and inelastic cases.
-
-This section will use momentum conservation as a constraint to solve for unknown quantities after impact.
-
-### Types of Collisions
+## Types of Collisions
 
 This section will distinguish between several classes of Newtonian collisions:
 
@@ -34,7 +20,9 @@ Each case will be derived independently and prepared for implementation as part 
 
 ---
 
-## Newton’s Third Law of Motion
+## Relevant Topics
+
+### Newton’s Third Law of Motion
 
 Newton’s Third Law states that for every action, there is an equal and opposite reaction. In the context of collisions, this means that when one body exerts a force on another during impact, the second body exerts an equal force in the opposite direction.
 
@@ -42,13 +30,13 @@ This principle can be expressed simply as:
 
 > If object 1 exerts a force on object 2, then object 2 simultaneously exerts an equal and opposite force on object 1.
 
-### Relevance to Collision Simulation
+#### Relevance to Collision Simulation
 
 In a simulation, this law ensures that the mutual forces between two bodies result in equal and opposite impulses. It guarantees conservation of momentum across the system and prevents artificial asymmetries that would violate physical realism.
 
 It also provides a foundation for deriving pairwise interactions during collision response. Whether forces are computed explicitly (in force-based systems) or implicitly via impulses (in impulse-based systems), this law governs how the bodies influence one another.
 
-### Practical Implications
+#### Practical Implications
 
 - In a discrete simulation step, Newton’s Third Law ensures that changes in velocity or momentum are symmetrical between colliding pairs.
 - It supports the formulation of **impulse-based response equations**, where a single impulse vector applied to one body must be negated and applied to the other.
@@ -56,11 +44,33 @@ It also provides a foundation for deriving pairwise interactions during collisio
 
 This law is particularly important for performance and correctness when computing collision responses in parallel (e.g., on the GPU), where force or impulse computations must maintain consistency across interacting body pairs.
 
----
+### Conservation of Momentum
 
-## Development Notes
+Conservation of momentum is a fundamental law of classical mechanics, stating that in a closed system with no external forces, the total linear momentum remains constant throughout a collision.
 
-The Newtonian collision models presented here will be the first to be implemented and tested in the simulation environment. They offer an accessible and computationally efficient starting point. More advanced formulations will be introduced in parallel in the [Modern Collision Models](Math-Collisions-Modern) section.
+In the context of rigid body simulation, this means that the vector sum of all momenta before a collision must equal the vector sum after the collision. It applies universally to all collisions—elastic or inelastic—and forms the basis for computing post-collision velocities.
+
+#### Definition
+
+> The total momentum of a system of objects is conserved if no net external force acts on the system.
+
+Momentum is defined as the product of mass and velocity, and in a multi-body system, this conservation law provides a constraint across all interacting objects during a collision event.
+
+#### Role in Collision Modeling
+
+In a simulation environment, conservation of momentum:
+
+- **Determines the outcome of collisions**: It allows the calculation of resulting velocities after a collision, given initial states and interaction types (e.g., elastic vs inelastic).
+- **Supports closed-form derivations**: It enables algebraic solutions for velocity updates under specific constraints (e.g., no external forces, known mass ratios).
+- **Remains valid across all Newtonian cases**: Regardless of the type of collision, momentum must be conserved—even when kinetic energy is not.
+
+#### Practical Considerations
+
+- In elastic collisions, conservation of momentum works in tandem with conservation of kinetic energy to fully determine the post-collision state.
+- In inelastic and perfectly inelastic collisions, momentum remains conserved, but kinetic energy is partially or entirely lost, requiring additional modeling assumptions.
+- In matrix formulations, conservation of momentum is often represented as a constraint in a linear system or incorporated as part of an impulse response equation.
+
+Accurately enforcing momentum conservation is essential for physical realism and simulation stability, particularly in multi-body systems and large-scale simulations.
 
 ---
 
