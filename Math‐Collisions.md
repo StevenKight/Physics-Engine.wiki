@@ -11,7 +11,7 @@ Each formulation will eventually be expressed in a form suitable for implementat
 
 ---
 
-## Newtonian Formulations
+## [Newtonian Formulations](Math‐Collisions-Newtonian)
 
 These pages focus on classical, discrete-time models using rigid body assumptions and Newton’s laws. They are widely used in game engines and real-time simulations.
 
