@@ -42,13 +42,4 @@ The engine avoids prebuilt simulation libraries in favor of direct control and e
 
 For an overview of the project, see the [main README](https://github.com/StevenKight/Physics-Engine/blob/main/README.md).
 
-## Ongoing Work
-
-This Wiki is in active development. Planned documentation includes:
-
-- Rigid body dynamics in matrix form
-- GPU kernel design for parallelized physics
-- Profiling methodology for simulation performance
-- Benchmarks and comparison with established engines
-
 Additional sections will be added as development progresses. For questions, feedback, or research discussion, please reach out via the main repository.
