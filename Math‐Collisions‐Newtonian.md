@@ -34,6 +34,30 @@ Each case will be derived independently and prepared for implementation as part 
 
 ---
 
+## Newton’s Third Law of Motion
+
+Newton’s Third Law states that for every action, there is an equal and opposite reaction. In the context of collisions, this means that when one body exerts a force on another during impact, the second body exerts an equal force in the opposite direction.
+
+This principle can be expressed simply as:
+
+> If object 1 exerts a force $\vec{F}_{12}$ on object 2, then object 2 simultaneously exerts a force $\vec{F}_{21} = -\vec{F}_{12}$ on object 1.
+
+### Relevance to Collision Simulation
+
+In a simulation, this law ensures that the mutual forces between two bodies result in equal and opposite impulses. It guarantees conservation of momentum across the system and prevents artificial asymmetries that would violate physical realism.
+
+It also provides a foundation for deriving pairwise interactions during collision response. Whether forces are computed explicitly (in force-based systems) or implicitly via impulses (in impulse-based systems), this law governs how the bodies influence one another.
+
+### Practical Implications
+
+- In a discrete simulation step, Newton’s Third Law ensures that changes in velocity or momentum are symmetrical between colliding pairs.
+- It supports the formulation of **impulse-based response equations**, where a single impulse vector applied to one body must be negated and applied to the other.
+- In a matrix-based system, this symmetry will emerge as a structural property of the constraint or force matrices, often resulting in block-symmetric or antisymmetric patterns.
+
+This law is particularly important for performance and correctness when computing collision responses in parallel (e.g., on the GPU), where force or impulse computations must maintain consistency across interacting body pairs.
+
+---
+
 ## Development Notes
 
 The Newtonian collision models presented here will be the first to be implemented and tested in the simulation environment. They offer an accessible and computationally efficient starting point. More advanced formulations will be introduced in parallel in the [Modern Collision Models](Math-Collisions-Modern) section.
