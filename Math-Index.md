@@ -14,7 +14,7 @@ The following categories will eventually contain detailed derivations and explan
 - Translating classical equations of motion into matrix form
 - Rigid body dynamics and constraint modeling
 
-[View Page](Math/Newtonian)
+[View Page](Math-Newtonian)
 
 ### 2. Force Models
 - Gravity, springs, and user-defined forces
