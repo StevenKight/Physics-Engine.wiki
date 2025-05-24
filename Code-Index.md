@@ -9,27 +9,27 @@ The implementation is centered around a modular, performance-focused architectur
 ### 1. Project Structure and Build System
 Overview of the repository layout, build configuration using CMake, and how the system compiles across multiple languages.
 
-[View Page](Code-Structure)
+_(Page to be added: Code-Structure)_
 
 ### 2. GPU Acceleration with CUDA
 Detailed explanation of how CUDA is used to offload matrix-heavy operations to the GPU, including custom kernels, cuBLAS integration, and memory handling.
 
-[View Page](Code-CUDA)
+_(Page to be added: Code-CUDA)_
 
 ### 3. Fortran Integration
 Discussion of where and why Fortran is used, how it integrates with the C++ codebase, and which numerical routines are handled by Fortran.
 
-[View Page](Code-Fortran)
+_(Page to be added: Code-Fortran)_
 
 ### 4. Performance Strategy and Profiling
 Covers optimization techniques, hardware considerations, and tools used to measure and improve performance, including GPU/CPU balance and bottleneck resolution.
 
-[View Page](Code-Performance)
+_(Page to be added: Code-Performance)_
 
 ### 5. Future Development Plans
 A brief outline of planned modules, architectural changes, and performance enhancements related to the codebase.
 
-[View Page](Code-Future)
+_(Page to be added: Code-Future)_
 
 ## Design Philosophy
 
