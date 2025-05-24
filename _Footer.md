@@ -6,4 +6,4 @@ This project is part of an ongoing personal research effort to explore high-perf
 
 See the [main repository](https://github.com/StevenKight/Physics-Engine) for build instructions and source code.
 
-For more information, questions, or collaboration inquiries, please reach out via the GitHub Issues page or by email at [sgk0711@gmail.com](sgk0711@gmail.com).
+For more information, questions, or collaboration inquiries, please reach out via the GitHub Issues page or by email at [sgk0711@gmail.com](mailto:sgk0711@gmail.com).
