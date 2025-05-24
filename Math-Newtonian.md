@@ -38,8 +38,6 @@ While classical Newtonian physics is scalar in its original form, this project a
 - [Newtonian gravity as a force computation](Math‐Newtonian‐Gravity)
 - Force accumulation and net force computation (planned)
 - Rigid body state representation in matrix form (planned)
-- Time-stepping and numerical integration schemes (planned)
-- Constraints and their algebraic formulation (planned)
 
 Each of these topics will be elaborated on in separate subpages with full derivations and examples.
 
