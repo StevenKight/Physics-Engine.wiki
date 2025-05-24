@@ -17,7 +17,7 @@ This section covers the mathematical models, derivations, and numerical methods 
 - Discussions of numerical integration techniques and stability
 - Analytical context for optimization choices
 
-[Go to Math Section](Math-Index)
+[Go to Math Section](Math‐Index)
 
 ### Code and Implementation
 
@@ -28,7 +28,7 @@ This section explores the design and structure of the codebase, including detail
 - GPU offloading strategies and memory considerations
 - Modular design and build configuration using CMake
 
-[Go to Code Section](Code-Index)
+[Go to Code Section](Code‐Index)
 
 ## About This Project
 
