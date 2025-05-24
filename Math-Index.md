@@ -10,17 +10,11 @@ Although implementation is still in early stages, this section will document the
 
 The following categories will eventually contain detailed derivations and explanations:
 
-### 1. ewtonian Mechanics (Classical Foundation)
+### 1. Newtonian Mechanics (Classical Foundation)
 - Translating classical equations of motion into matrix form
 - Rigid body dynamics and constraint modeling
 
 [View Page](Math-Newtonian)
-
-### 2. Force Models
-- Gravity, springs, and user-defined forces
-- Matrix representation of spatially varying forces
-
-_(Page to be added: Math-Forces)_
 
 ### 3. Collision Theory
 - Continuous and discrete collision models
