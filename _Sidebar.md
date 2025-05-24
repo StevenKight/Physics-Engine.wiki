@@ -10,7 +10,7 @@
    - TBD
 - [Collisions](Math‐Collisions)
    - [Newtonian](Math‐Collisions-Newtonian)
-   - _(Page to be added: Math-Collisions-Modern)_
+   - [Modern](Math-Collisions-Modern)
 - TBD
 
 ## Code and Implementation
