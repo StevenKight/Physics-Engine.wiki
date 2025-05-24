@@ -22,18 +22,7 @@ The following categories will eventually contain detailed derivations and explan
 
 [View Page](Math‐Collisions)
 
-### 4. Numerical Integration Methods
-- Time-stepping schemes: Euler, semi-implicit Euler, Verlet, Runge-Kutta
-- Stability and error analysis in the context of HPC
-
-_(Page to be added: Math-Numerics)_
-
-### 5. General Matrix Techniques and Optimization Theory
-- Sparse vs dense matrix operations
-- Decomposition techniques
-- Conditioning and numerical accuracy in simulation contexts
-
-_(Page to be added: Math-Matrix-Techniques)_
+### More to be announced
 
 ## Status
 
