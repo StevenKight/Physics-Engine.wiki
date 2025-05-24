@@ -3,18 +3,18 @@
 [Home](Home)
 
 ## Mathematical Foundations
-[Math Overview](Math-Index)
-- [Newtonian Physics](Math-Newtonian)
-   - [Newtonian Gravity](Math-Newtonian-Gravity)
+[Math Overview](Math‐Index)
+- [Newtonian Physics](Math‐Newtonian)
+   - [Newtonian Gravity](Math‐Newtonian‐Gravity)
    - _(Page to be added: Math-Newtonian-Net-Forces)
    - TBD
 - [Collisions](Math‐Collisions)
    - [Newtonian](Math‐Collisions‐Newtonian)
-   - [Modern](Math-Collisions-Modern)
+   - [Modern](Math‐Collisions‐Modern)
 - TBD
 
 ## Code and Implementation
-[Code Overview](Code-Index)
+[Code Overview](Code‐Index)
 - _(Page to be added: Code-Structure)_
 - _(Page to be added: Code-CUDA)_
 - _(Page to be added: Code-Fortran)_
