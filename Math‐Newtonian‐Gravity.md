@@ -158,3 +158,5 @@ $$
 
 Where:
 - $x_{1 \times N}$, $x_{1 \times N}$, $x_{1 \times N}$ are $1 \times N$ matrices of the _Cartesian_ coordinates of the center of mass of all objects.
+
+Back to [Newtonian Overview](Math‐Newtonian)
