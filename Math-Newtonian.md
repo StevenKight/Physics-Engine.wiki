@@ -34,8 +34,6 @@ While classical Newtonian physics is scalar in its original form, this project a
 
 ## Topics Covered
 
-- Reformulation of Newton’s Second Law: `F = ma → M a = F` (planned)
-- Position, velocity, and acceleration vectors (planned)
 - [Newtonian gravity as a force computation](Math‐Newtonian‐Gravity)
 - Force accumulation and net force computation (planned)
 - Rigid body state representation in matrix form (planned)
