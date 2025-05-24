@@ -7,3 +7,5 @@ Newtonian formulations serve as the foundation for many real-time and physically
 All derivations will be constructed from first principles and restructured where appropriate to support matrix-based implementation. These models will be used as the initial implementation baseline for the High-Performance Physics Engine.
 
 ## Later implementations and derivations to come
+
+Back to [Collisions Overview](Math‐Collisions).
