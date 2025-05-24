@@ -7,3 +7,5 @@ Unlike impulse-based models, these formulations often express collisions as cons
 While more computationally intensive, these techniques offer improved realism and flexibility, particularly for high-fidelity or research-grade simulations.
 
 ## Later implementations and derivations to come
+
+Back to [Collisions Overview](Math‐Collisions).
