@@ -20,7 +20,7 @@ The following categories will eventually contain detailed derivations and explan
 - Continuous and discrete collision models
 - Derivation of impulse and restitution methods
 
-[View Page](Math-Collisions)
+[View Page](Math‐Collisions)
 
 ### 4. Numerical Integration Methods
 - Time-stepping schemes: Euler, semi-implicit Euler, Verlet, Runge-Kutta
