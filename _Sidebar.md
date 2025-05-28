@@ -6,7 +6,7 @@
 [Math Overview](Math‐Index)
 - [Newtonian Physics](Math‐Newtonian)
    - [Gravity](Math‐Newtonian‐Gravity)
-   - _(Page to be added: Math-Newtonian-Net-Forces)
+   - [Motion Models](Math-Newtonian-Motion)
    - TBD
 - [Collisions](Math‐Collisions)
    - [Newtonian](Math‐Collisions‐Newtonian)
