@@ -16,12 +16,6 @@ The following categories will eventually contain detailed derivations and explan
 
 [View Page](Math‐Newtonian)
 
-### 3. Collision Theory
-- Continuous and discrete collision models
-- Derivation of impulse and restitution methods
-
-[View Page](Math‐Collisions)
-
 ### More to be announced
 
 ## Status
