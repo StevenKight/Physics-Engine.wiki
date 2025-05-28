@@ -7,7 +7,7 @@
 - [Newtonian Physics](Math‐Newtonian)
    - [Gravity](Math‐Newtonian‐Gravity)
    - [Motion Models](Math-Newtonian-Motion)
-   - [Collisions](Math‐Collisions‐Newtonian)
+   - [Collisions](Math‐Newtonian‐Collisions)
    - TBD
 - _(Planned pages: Modern Physics)_
 
