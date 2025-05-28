@@ -7,11 +7,9 @@
 - [Newtonian Physics](Math‐Newtonian)
    - [Gravity](Math‐Newtonian‐Gravity)
    - [Motion Models](Math-Newtonian-Motion)
+   - [Collisions](Math‐Collisions‐Newtonian)
    - TBD
-- [Collisions](Math‐Collisions)
-   - [Newtonian](Math‐Collisions‐Newtonian)
-   - [Modern](Math‐Collisions‐Modern)
-- TBD
+- _(Planned pages: Modern Physics)_
 
 ## Code and Implementation
 [Code Overview](Code‐Index)
