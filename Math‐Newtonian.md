@@ -1,90 +1,44 @@
-# Newtonian Motion Models
+# Newtonian Physics in Matrix Form
 
-## Newton’s Laws of Motion
+This section provides a general overview of how Newtonian mechanics is approached within the High-Performance Physics Engine. The goal is to establish a classical foundation using Newton’s laws, from which modern formulations (e.g., Lagrangian, Hamiltonian, or geometric mechanics) may later evolve or replace specific components.
 
-Newton’s Laws of Motion are the foundation of classical (Newtonian) mechanics. They describe the relationship between the forces acting on a body and the motion of that body. 
-### First Law - Inertia
-A body at rest will remain at rest, and a body in uniform motion will continue in uniform motion unless acted upon by an external force.
+## Purpose of This Section
 
-This law defines the concept of inertia: objects resist changes to their velocity unless a net external force is applied.
+- Provide a clear, structured formulation of Newtonian mechanics using matrix operations.
+- Lay the groundwork for GPU-accelerated simulation using CUDA and cuBLAS.
+- Offer a reference framework for testing, benchmarking, and validating alternative models in the future.
 
-### Second Law - Force and Acceleration
-At any moment in time, the total (net) force acting on a body is equal to the product of its mass and its acceleration:
+## Approach
 
-$$
-\vec{F_{\text{net}}} = m \vec{a}
-$$
+This project reformulates classical Newtonian physics with an emphasis on:
 
-Where:
-- $\vec{F_{net}}$ is the total force vector acting on a body
+- **Vector and matrix representations** of force, velocity, and acceleration
+- **Numerical integration schemes** compatible with GPU computation
+- **System-wide representations** of multi-body dynamics and constraints
 
-This is the central equation governing motion in Newtonian mechanics and serves as the basis for numerical integration.
+While classical Newtonian physics is scalar in its original form, this project aims to express all relationships using linear algebra, enabling high-throughput computation on modern hardware.
 
-Alternatively, the second law can be described as the rate of change of the body's momentum over time. Expressed as: 
+## Guiding Principles
 
-$$
-\vec{F_{\text{net}}} = \frac{\Delta p}{\Delta t}
-$$
+1. **Start simple, scale later**  
+   Begin with basic particle systems and rigid body mechanics, with progressively more complexity introduced.
 
-$$
-p = m v
-$$
+2. **Matrix-first design**  
+   All physics equations are recast into matrix form early in the derivation to facilitate GPU acceleration.
 
-This form is especially useful when dealing with systems where mass is not constant or when expressing impulse-based interactions.
+3. **Modularity of physics**  
+   Forces, constraints, and integration steps are designed to be swappable. For example, Newtonian dynamics can later be replaced with Lagrangian dynamics without restructuring the rest of the engine.
 
-### Third Law — Action and Reaction
-For every action, there is an equal and opposite reaction. If body 1 exerts a force on body 2, then body 2 simultaneously exerts a force of equal magnitude and opposite direction on body 1:
+4. **Numerical stability as a priority**  
+   Emphasis is placed on stability under high-performance simulation, especially when using lower-precision GPU floats.
 
-$$
-\vec{F_{12}} = -\vec{F_{21}}
-$$
+## Topics Covered
 
-Where:
-- $\vec{F_{ij}}$ is the force exerted on body $i$ by body $j$.
+- [Newtonian collisions](Math‐Newtonian‐Collisions)
+- [Newtonian gravity as a force computation](Math‐Newtonian‐Gravity)
+- [Classical Mechanics and Force Accumulation](Math‐Newtonian‐Motion)
 
-This principle ensures that interactions between bodies conserve momentum and supports the symmetric treatment of forces in both analytical derivations and numerical computation.
-
-## Force Accumulation and Superposition
-
-In Newtonian mechanics, the net force acting on a body is the **vector sum** of all individual forces applied to it. This principle is known as the **superposition of forces**.
-
-If multiple forces $( \vec{F}_1, \vec{F}_2, \dots, \vec{F}_n )$ act on a single body, the total (net) force is given by:
-
-$$
-\vec{F_{\text{total}}} = \sum_{i=1}^{N}\vec{F_i}
-$$
-
-This superposition principle applies to all force types, including but not limited to:
-- [Gravitational forces](Math‐Newtonian‐Gravity)
-- Contact forces (normal, frictional)
-- Applied or external forces
-- Electromagnetic forces (if present)
-
-Each force contributes independently to the net force, and their vector sum determines the resulting acceleration of the body through Newton’s Second Law:
-
-$$
-\vec{F}_{\text{net}} = m \vec{a}
-$$
-
-This additive behavior is fundamental to all multi-force systems and provides the basis for both analytical formulations and computational models in classical mechanics.
-
-## Kinematics: Position, Velocity, Acceleration
-
-Kinematics describes the motion of bodies without reference to the forces that cause it. In Newtonian mechanics, the motion of a body is characterized by three time-dependent vector quantities:
-- **Position** $\vec{x}(t)$
-- **Velocity** $\vec{v}(t)$
-- **Acceleration** $\vec{a}(t)$
-### Velocity
-Velocity is the time derivative of position:
-$$
-\vec{v}(t) = \frac{d\vec{x}(t)}{dt}
-$$
-### Acceleration
-Acceleration is the time derivative of velocity and, thus, the second time derivative of the position:
-
-$$
-\vec{a}(t) = \frac{d\vec{v}(t)}{dt} = \frac{d^2\vec{x}(t)}{dt^2}
-$$
+Each of these topics will be elaborated on in separate sub-pages with full derivations and examples.
 
 ---
-Back to [Newtonian Overview](Math‐Newtonian).
+Back to [Math Overview](Math‐Index).
