@@ -44,7 +44,6 @@ Where:
 
 This principle ensures that interactions between bodies conserve momentum and supports the symmetric treatment of forces in both analytical derivations and numerical computation.
 
----
 ## Force Accumulation and Superposition
 
 In Newtonian mechanics, the net force acting on a body is the **vector sum** of all individual forces applied to it. This principle is known as the **superposition of forces**.
@@ -69,7 +68,6 @@ $$
 
 This additive behavior is fundamental to all multi-force systems and provides the basis for both analytical formulations and computational models in classical mechanics.
 
----
 ## Kinematics: Position, Velocity, Acceleration
 
 Kinematics describes the motion of bodies without reference to the forces that cause it. In Newtonian mechanics, the motion of a body is characterized by three time-dependent vector quantities:
@@ -89,5 +87,4 @@ $$
 $$
 
 ---
-
 Back to [Newtonian Overview](Math‐Newtonian).
