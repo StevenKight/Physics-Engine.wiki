@@ -5,9 +5,9 @@
 ## Mathematical Foundations
 [Math Overview](Math‐Index)
 - [Newtonian Physics](Math‐Newtonian)
-   - [Gravity](Math‐Newtonian‐Gravity)
    - [Motion Models](Math‐Newtonian‐Motion)
    - [Collisions](Math‐Newtonian‐Collisions)
+   - [Gravity](Math‐Newtonian‐Gravity)
    - TBD
 - _(Planned pages: Modern Physics)_
 
