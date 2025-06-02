@@ -34,9 +34,9 @@ While classical Newtonian physics is scalar in its original form, this project a
 
 ## Topics Covered
 
+- [Classical Mechanics and Force Accumulation](Math‐Newtonian‐Motion)
 - [Newtonian collisions](Math‐Newtonian‐Collisions)
 - [Newtonian gravity as a force computation](Math‐Newtonian‐Gravity)
-- [Classical Mechanics and Force Accumulation](Math‐Newtonian‐Motion)
 
 Each of these topics will be elaborated on in separate sub-pages with full derivations and examples.
 
