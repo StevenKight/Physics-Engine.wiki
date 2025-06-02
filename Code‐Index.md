@@ -2,8 +2,9 @@
 
 This section documents the design, structure, and technical implementation details of the High-Performance Physics Engine. It is intended for developers and researchers interested in the code architecture, performance strategies, and system-level decisions behind the engine.
 
-The implementation is centered around a modular, performance-focused architecture using a combination of C++, CUDA, and Fortran.
+The implementation is centered around a modular, performance-focused architecture using a combination of C/C++, CUDA, and Fortran.
 
+---
 ## Contents
 
 ### 1. Project Structure and Build System
@@ -26,6 +27,7 @@ Covers optimization techniques, hardware considerations, and tools used to measu
 
 _(Page to be added: Code-Performance)_
 
+---
 ## Design Philosophy
 
 The engine’s implementation avoids external simulation libraries to allow for full control and transparency. Every component is designed to:
@@ -35,10 +37,11 @@ The engine’s implementation avoids external simulation libraries to allow for 
 - Provide a flexible base for experimentation and expansion
 
 The use of multiple languages is intentional:
-- C++ provides structure, memory management, and control flow.
+- C/C++ provides structure, memory management, and control flow.
 - CUDA handles intensive, parallelizable computations.
 - Fortran is reserved for smaller, CPU-bound routines that benefit from low-level array optimization.
 
 Each page in this section ties the implementation back to the underlying theory where appropriate.
 
+---
 Return to the [Wiki Home](Home).
