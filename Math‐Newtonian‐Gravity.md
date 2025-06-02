@@ -2,7 +2,6 @@
 
 This section outlines the classical Newtonian model for gravitational force, which forms the basis for gravitational interactions in the engine.
 
----
 ## Gravitational Force Equation
 
 > **Note:** This force must be computed for every unique pair of bodies in the system. A naive implementation will result in a time complexity of approximately $O(N^2)$ at best, where $N$ is the number of bodies in the simulation.
@@ -62,7 +61,6 @@ Where:
 - $r$ is the scalar distance between the centers of mass of the bodies.
 - $x_n$, $y_n$, $z_n$ are the _Cartesian_ coordinates of the center of mass of body $n$.
 
----
 ## Matrix Derivations
 
 If instead of $m_n m_k$ we regard $m_n$ as a column vector with a shape of $N \times 1$, where $N$ is the number of bodies, that contains the masses of all desired bodies and $m_k$ as $m_k = m_n^T$ and we regard $r$ as an $N \times N$ matrix of the distance between each body's center of mass, such that the diagonal will be 0, then the equation can be simplified using matrix multiplication to:
@@ -87,6 +85,7 @@ $$
 Where:
 - $i$ is the body to gather the force for
 - $f_{ \ i \ j}$ is the $i\text{th}$ column in the $j\text{th}$ row of the $f$ matrix where $f = F_{N \times N}$ from above
+
 ### Distance Calculation
 
 The $N \times N$ matrix of distances, $r$, can be found as the following formula:
@@ -136,7 +135,6 @@ $$
 Where:
 - $x_{1 \times N}$, $x_{1 \times N}$, $x_{1 \times N}$ are $1 \times N$ matrices of the _Cartesian_ coordinates of the center of mass of all bodies.
 
----
 ### Matrix Final Form
 
 Thus, by applying all the above matrix formulations, we can arrive at a final form for Newtonian gravity using matrices as:
@@ -161,5 +159,4 @@ Where:
 - $x_{1 \times N}$, $x_{1 \times N}$, $x_{1 \times N}$ are $1 \times N$ matrices of the _Cartesian_ coordinates of the center of mass of all bodies.
 
 ---
-
 Back to [Newtonian Overview](Math‐Newtonian).
