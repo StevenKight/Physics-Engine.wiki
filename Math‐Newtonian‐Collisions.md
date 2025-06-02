@@ -6,7 +6,6 @@ Newtonian formulations serve as the foundation for many real-time and physically
 
 All derivations in this section will be constructed from first principles and, where appropriate, restructured to support matrix-based computation and GPU acceleration. These models will form the initial implementation baseline for the High-Performance Physics Engine.
 
----
 ## Types of Collisions
 
 This section will distinguish between several classes of Newtonian collisions:
@@ -17,7 +16,6 @@ This section will distinguish between several classes of Newtonian collisions:
 
 Each case will be derived independently and prepared for implementation as part of the simulation engine's modular response system.
 
----
 ## Relevant Topics
 
 ### [Newton’s Third Law of Motion](Math‐Newtonian‐Motion)
@@ -70,8 +68,6 @@ In a simulation environment, conservation of momentum:
 
 Accurately enforcing momentum conservation is essential for physical realism and simulation stability, particularly in multi-body systems and large-scale simulations.
 
----
-
 ## Elastic Collisions
 
 An elastic collision is a collision in which two bodies collide and the total kinetic energy of the two bodies remains the same. In an ideal, perfectly elastic collision, there is no net loss of kinetic energy into other forms such as heat, noise, or potential energy.
@@ -104,5 +100,4 @@ v_{B2} = \frac{2 m_A}{m_A + m_B} v_{A1} + \frac{m_B - m_A}{m_A + m_B} v_{B1}
 $$
 
 ---
-
 Back to [Newtonian Overview](Math‐Newtonian).
