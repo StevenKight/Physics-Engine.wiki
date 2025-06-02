@@ -6,7 +6,7 @@
 [Math Overview](Math‐Index)
 - [Newtonian Physics](Math‐Newtonian)
    - [Gravity](Math‐Newtonian‐Gravity)
-   - [Motion Models](Math-Newtonian-Motion)
+   - [Motion Models](Math‐Newtonian‐Motion)
    - [Collisions](Math‐Newtonian‐Collisions)
    - TBD
 - _(Planned pages: Modern Physics)_
