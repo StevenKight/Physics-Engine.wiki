@@ -64,9 +64,9 @@ This additive behavior is fundamental to all multi-force systems and provides th
 ## Kinematics: Position, Velocity, Acceleration
 
 Kinematics describes the motion of bodies without reference to the forces that cause it. In Newtonian mechanics, the motion of a body is characterized by three time-dependent vector quantities:
-- **Position** \( $\vec{x}(t)$ \)
-- **Velocity** \( $\vec{v}(t)$ \)
-- **Acceleration** \( $\vec{a}(t)$ \)
+- **Position** ( $\vec{x}(t)$ )
+- **Velocity** ( $\vec{v}(t)$ )
+- **Acceleration** ( $\vec{a}(t)$ )
 ### Velocity
 Velocity is the time derivative of position:
 $$
@@ -74,6 +74,7 @@ $$
 $$
 ### Acceleration
 Acceleration is the time derivative of velocity and, thus, the second time derivative of the position:
+
 $$
 \vec{a}(t) = \frac{d\vec{v}(t)}{dt} = \frac{d^2\vec{x}(t)}{dt^2}
 $$
