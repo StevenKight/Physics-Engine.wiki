@@ -7,7 +7,6 @@ Newtonian formulations serve as the foundation for many real-time and physically
 All derivations in this section will be constructed from first principles and, where appropriate, restructured to support matrix-based computation and GPU acceleration. These models will form the initial implementation baseline for the High-Performance Physics Engine.
 
 ---
-
 ## Types of Collisions
 
 This section will distinguish between several classes of Newtonian collisions:
@@ -19,10 +18,9 @@ This section will distinguish between several classes of Newtonian collisions:
 Each case will be derived independently and prepared for implementation as part of the simulation engine's modular response system.
 
 ---
-
 ## Relevant Topics
 
-### Newton’s Third Law of Motion
+### [Newton’s Third Law of Motion](Math‐Newtonian‐Motion)
 
 Newton’s Third Law states that for every action, there is an equal and opposite reaction. In the context of collisions, this means that when one body exerts a force on another during impact, the second body exerts an equal force in the opposite direction.
 
@@ -40,7 +38,7 @@ It also provides a foundation for deriving pairwise interactions during collisio
 
 - In a discrete simulation step, Newton’s Third Law ensures that changes in velocity or momentum are symmetrical between colliding pairs.
 - It supports the formulation of **impulse-based response equations**, where a single impulse vector applied to one body must be negated and applied to the other.
-- In a matrix-based system, this symmetry will emerge as a structural property of the constraint or force matrices, often resulting in block-symmetric or antisymmetric patterns.
+- In a matrix-based system, this symmetry will emerge as a structural property of the constraint or force matrices, often resulting in block-symmetric or anti-symmetric patterns.
 
 This law is particularly important for performance and correctness when computing collision responses in parallel (e.g., on the GPU), where force or impulse computations must maintain consistency across interacting body pairs.
 
@@ -107,7 +105,4 @@ $$
 
 ---
 
-**Related Pages**
-
-- [Collisions Overview](Math-Collisions)
-- [Newtonian Overview](Math-Newtonian)
+Back to [Newtonian Overview](Math‐Newtonian).
