@@ -6,7 +6,7 @@ The goal is to derive each model from first principles and restructure it in a f
 
 Although implementation is still in early stages, this section will document the full theoretical development as it evolves.
 
-## Planned Topics
+## Topics
 
 The following categories will eventually contain detailed derivations and explanations:
 
