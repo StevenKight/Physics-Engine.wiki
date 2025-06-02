@@ -6,7 +6,6 @@ The goal is to derive each model from first principles and restructure it in a f
 
 Although implementation is still in early stages, this section will document the full theoretical development as it evolves.
 
----
 ## Planned Topics
 
 The following categories will eventually contain detailed derivations and explanations:
@@ -19,7 +18,6 @@ The following categories will eventually contain detailed derivations and explan
 
 ### More to be announced
 
----
 ## Status
 
 The mathematics behind this project is currently in development. As derivations are completed and validated, they will be documented here with references, diagrams, and commentary.
@@ -30,4 +28,5 @@ Each page will aim to:
 - Discuss numerical and computational considerations
 - Link directly to corresponding code (when available)
 
+---
 Return to the [Wiki Home](Home).
