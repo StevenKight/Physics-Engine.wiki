@@ -3,6 +3,7 @@
 ## Newton’s Laws of Motion
 
 Newton’s Laws of Motion are the foundation of classical (Newtonian) mechanics. They describe the relationship between the forces acting on a body and the motion of that body. 
+
 ### First Law - Inertia
 A body at rest will remain at rest, and a body in uniform motion will continue in uniform motion unless acted upon by an external force.
 
