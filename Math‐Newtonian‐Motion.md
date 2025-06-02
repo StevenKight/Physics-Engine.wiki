@@ -75,11 +75,14 @@ Kinematics describes the motion of bodies without reference to the forces that c
 - **Position** $\vec{x}(t)$
 - **Velocity** $\vec{v}(t)$
 - **Acceleration** $\vec{a}(t)$
+
 ### Velocity
 Velocity is the time derivative of position:
+
 $$
 \vec{v}(t) = \frac{d\vec{x}(t)}{dt}
 $$
+
 ### Acceleration
 Acceleration is the time derivative of velocity and, thus, the second time derivative of the position:
 
