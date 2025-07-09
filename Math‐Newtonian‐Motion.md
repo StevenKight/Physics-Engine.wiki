@@ -61,7 +61,7 @@ This superposition principle applies to all force types, including but not limit
 - Applied or external forces
 - Electromagnetic forces (if present)
 
-Each force contributes independently to the net force at each time-step, and their vector sum determines the resulting acceleration of the body through Newton’s [[#Second Law - Force and Acceleration]]:
+Each force contributes independently to the net force at each time-step, and their vector sum determines the resulting acceleration of the body through Newton’s Second Law:
 
 $$
 \vec{F}_{\text{net}} = m \vec{a}
