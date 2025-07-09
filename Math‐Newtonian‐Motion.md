@@ -89,6 +89,7 @@ Acceleration is the time derivative of velocity and, thus, the second time deriv
 $$
 \vec{a}(t) = \frac{d\vec{v}(t)}{dt} = \frac{d^2\vec{x}(t)}{dt^2}
 $$
+
 ## Numerical Integration of Motion
 
 In physics simulations, motion is computed step-by-step using discrete time intervals (timesteps). Because acceleration, velocity, and position are continuous quantities defined by differential equations, we use **numerical integration** methods to approximate their values over time.
@@ -102,9 +103,11 @@ Euler integration is the simplest numerical method. It updates velocity and posi
 $$
 \vec{v}_{t + \Delta t} = \vec{v}_t + \vec{a}_t \Delta t
 $$
+
 $$
 \vec{x}_{t + \Delta t} = \vec{x}_t + \vec{v}_t \Delta t
 $$
+
 #### Advantages:
   - Easy to implement  
   - Computationally inexpensive  
@@ -120,6 +123,7 @@ Verlet integration emphasizes updating position directly and implicitly incorpor
 $$
 \vec{x}_{t + \Delta t} = 2\vec{x}_t - \vec{x}_{t - \Delta t} + \vec{a}_t \Delta t^2
 $$
+
 #### Advantages:
   - Time-reversible and symplectic, which helps conserve energy  
   - Very stable for systems with conservative forces (e.g., orbital simulations, particle systems)  
@@ -132,14 +136,17 @@ Verlet integration is widely used in molecular dynamics and particle systems for
 
 ### Velocity Verlet Integration
 Velocity Verlet combines the benefits of Verlet’s stability with explicit velocity tracking:
+
 $$
 \vec{x}_{t + \Delta t} = \vec{x}_t + \vec{v}_t \Delta t + \frac{1}{2} \vec{a}_t \Delta t^2
 $$
 
 After calculating the new acceleration $\vec{a}_{t + \Delta t}$, velocity is updated as:
+
 $$
 \vec{v}_{t + \Delta t} = \vec{v}_t + \frac{1}{2} (\vec{a}_t + \vec{a}_{t + \Delta t}) \Delta t
 $$
+
 #### Advantages:  
   - Combines accuracy with stability  
   - Explicit velocity simplifies force and momentum calculations  
