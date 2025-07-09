@@ -118,10 +118,10 @@ $$
 Euler integration is suitable for simple or preliminary simulations but is generally less accurate for complex or long-running simulations.
 
 ### Verlet Integration
-Verlet integration emphasizes updating position directly and implicitly incorporates velocity by referencing previous positions:
+Verlet integration emphasizes updating position directly and implicitly incorporates velocity by referencing previous positions and acceleration:
 
 $$
-\vec{x}_{t + \Delta t} = 2\vec{x}_t - \vec{x}_{t - \Delta t} + \vec{a}_t \Delta t^2
+\vec{x}\_{t + \Delta t} = 2\vec{x}\_{t} - \vec{x}\_{t} + \vec{a}\_t \Delta t^2 + \mathcal{O}(\Delta t^4)
 $$
 
 #### Advantages:
@@ -138,13 +138,11 @@ Verlet integration is widely used in molecular dynamics and particle systems for
 Velocity Verlet combines the benefits of Verlet’s stability with explicit velocity tracking:
 
 $$
-\vec{x}_{t + \Delta t} = \vec{x}_t + \vec{v}_t \Delta t + \frac{1}{2} \vec{a}_t \Delta t^2
+\vec{x}\_{t + \Delta t} = \vec{x}\_{t} + \vec{v}_{t} \Delta t + \frac{1}{2} \vec{a}\_{t} \Delta t^2
 $$
 
-After calculating the new acceleration $\vec{a}_{t + \Delta t}$, velocity is updated as:
-
 $$
-\vec{v}_{t + \Delta t} = \vec{v}_t + \frac{1}{2} (\vec{a}_t + \vec{a}_{t + \Delta t}) \Delta t
+\vec{v}\_{t + \Delta t} = \vec{v}\_{t} + \frac{\vec{a}\_{t} + \vec{a}\_{t + \Delta t}}{2} \Delta t
 $$
 
 #### Advantages:  
@@ -152,7 +150,7 @@ $$
   - Explicit velocity simplifies force and momentum calculations  
   - Commonly used in physics engines and molecular simulations  
 #### Disadvantages:  
-  - Slightly more complex than basic Verlet or Euler methods  
+  - Slightly more complex than basic Verlet or Euler methods
   - Assumes a constant time-step
 
 Velocity Verlet is a solid, practical choice for most physics simulations requiring both stable and accurate integration.
