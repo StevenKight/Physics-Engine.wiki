@@ -17,9 +17,9 @@ $$
 $$
 
 Where:
-- $\vec{F_{net}}$ is the total force vector acting on a body
+- $\vec{F_{\text{net}}}$ is the total force vector acting on a body
 
-This is the central equation governing motion in Newtonian mechanics and serves as the basis for numerical integration.
+This is the central equation governing motion in Newtonian mechanics and serves as the basis for numerical integration over discrete time steps.
 
 Alternatively, the second law can be described as the rate of change of the body's momentum over time. Expressed as: 
 
@@ -61,7 +61,7 @@ This superposition principle applies to all force types, including but not limit
 - Applied or external forces
 - Electromagnetic forces (if present)
 
-Each force contributes independently to the net force, and their vector sum determines the resulting acceleration of the body through Newton’s Second Law:
+Each force contributes independently to the net force at each time-step, and their vector sum determines the resulting acceleration of the body through Newton’s [[#Second Law - Force and Acceleration]]:
 
 $$
 \vec{F}_{\text{net}} = m \vec{a}
@@ -89,6 +89,75 @@ Acceleration is the time derivative of velocity and, thus, the second time deriv
 $$
 \vec{a}(t) = \frac{d\vec{v}(t)}{dt} = \frac{d^2\vec{x}(t)}{dt^2}
 $$
+## Numerical Integration of Motion
+
+In physics simulations, motion is computed step-by-step using discrete time intervals (timesteps). Because acceleration, velocity, and position are continuous quantities defined by differential equations, we use **numerical integration** methods to approximate their values over time.
+
+This section introduces common numerical integration methods used to simulate motion in Newtonian mechanics.
+
+### Euler Integration (Explicit)
+
+Euler integration is the simplest numerical method. It updates velocity and position using the current acceleration and velocity values:
+
+$$
+\vec{v}_{t + \Delta t} = \vec{v}_t + \vec{a}_t \Delta t
+$$
+$$
+\vec{x}_{t + \Delta t} = \vec{x}_t + \vec{v}_t \Delta t
+$$
+#### Advantages:
+  - Easy to implement  
+  - Computationally inexpensive  
+#### Disadvantages:  
+  - Can be unstable if the timestep is too large  
+  - Errors accumulate quickly due to linear approximation  
+
+Euler integration is suitable for simple or preliminary simulations but is generally less accurate for complex or long-running simulations.
+
+### Verlet Integration
+Verlet integration emphasizes updating position directly and implicitly incorporates velocity by referencing previous positions:
+
+$$
+\vec{x}_{t + \Delta t} = 2\vec{x}_t - \vec{x}_{t - \Delta t} + \vec{a}_t \Delta t^2
+$$
+#### Advantages:
+  - Time-reversible and symplectic, which helps conserve energy  
+  - Very stable for systems with conservative forces (e.g., orbital simulations, particle systems)  
+#### Disadvantages:  
+  - Does not explicitly track velocity (though it can be approximated) 
+  - Requires storing previous positions, which complicates initialization  
+  - Assumes a constant time-step
+
+Verlet integration is widely used in molecular dynamics and particle systems for its stability and energy conservation.
+
+### Velocity Verlet Integration
+Velocity Verlet combines the benefits of Verlet’s stability with explicit velocity tracking:
+$$
+\vec{x}_{t + \Delta t} = \vec{x}_t + \vec{v}_t \Delta t + \frac{1}{2} \vec{a}_t \Delta t^2
+$$
+
+After calculating the new acceleration $\vec{a}_{t + \Delta t}$, velocity is updated as:
+$$
+\vec{v}_{t + \Delta t} = \vec{v}_t + \frac{1}{2} (\vec{a}_t + \vec{a}_{t + \Delta t}) \Delta t
+$$
+#### Advantages:  
+  - Combines accuracy with stability  
+  - Explicit velocity simplifies force and momentum calculations  
+  - Commonly used in physics engines and molecular simulations  
+#### Disadvantages:  
+  - Slightly more complex than basic Verlet or Euler methods  
+  - Assumes a constant time-step
+
+Velocity Verlet is a solid, practical choice for most physics simulations requiring both stable and accurate integration.
+
+### Future Work: Runge-Kutta Methods
+Runge-Kutta methods, especially the classical 4th order Runge-Kutta (RK4), provide even higher accuracy by sampling multiple intermediate slopes within each timestep.
+
+- More computationally intensive but significantly more precise  
+- Useful for simulations with rapidly changing or stiff forces  
+- A candidate for future improvements to increase accuracy in your simulations
+
+While not covered here, Runge-Kutta methods offer a tradeoff of greater accuracy for higher computational cost, and are useful for complex or stiff systems.
 
 ---
 Back to [Newtonian Overview](Math‐Newtonian).
