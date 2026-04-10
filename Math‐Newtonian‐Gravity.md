@@ -274,6 +274,33 @@ $$
 
 Note that $\hat{\mathbf{D}}_{ii}$ is undefined since $r_{ii} = 0$; these diagonal entries should be masked in any downstream calculation.
 
+### Optimization
+
+When only $r^2$ is needed (e.g. to normalize $\mathbf{D}$) and not the full difference tensor, the squared distances can be computed more efficiently by expanding the dot product directly. Starting from:
+
+$$
+r_{ij}^2 = (x_j - x_i)^2 + (y_j - y_i)^2 + (z_j - z_i)^2
+$$
+
+Expanding and grouping by point:
+
+$$
+r_{ij}^2 = \underbrace{(x_i^2 + y_i^2 + z_i^2)}_{\|\mathbf{p}_i\|^2} - 2\underbrace{(x_ix_j + y_iy_j + z_iz_j)}_{(\mathbf{PP}^T)_{ij}} + \underbrace{(x_j^2 + y_j^2 + z_j^2)}_{\|\mathbf{p}_j\|^2}
+$$
+
+In matrix form, letting $\|\mathbf{P}\|^2$ be the $N \times 1$ column vector of squared norms $\|\mathbf{p}_i\|^2 = x_i^2 + y_i^2 + z_i^2$:
+
+$$
+r^2 = \|\mathbf{P}\|^2 \mathbf{1}^T + \mathbf{1}\|\mathbf{P}\|^{2T} - 2\mathbf{PP}^T
+$$
+
+Where:
+- $\|\mathbf{P}\|^2 \mathbf{1}^T$ broadcasts $\|\mathbf{p}_i\|^2$ across all columns, contributing the $i$-indexed term.
+- $\mathbf{1}\|\mathbf{P}\|^{2T}$ broadcasts $\|\mathbf{p}_j\|^2$ across all rows, contributing the $j$-indexed term.
+- $\mathbf{PP}^T$ computes all pairwise dot products in a single matrix multiply.
+
+This avoids explicitly forming the $N \times N \times 3$ tensor $\mathbf{D}$ to compute $r^2$, replacing three outer-difference matrices with a single GEMM plus two broadcasts. Note that $\mathbf{D}$ is still required separately to compute the unit direction tensor $\hat{\mathbf{D}}_{ij}$.
+
 ---
 
 Back to [Newtonian Overview](Math-Newtonian).
