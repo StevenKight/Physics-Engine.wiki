@@ -1,9 +1,6 @@
 ---
 
-**High-Performance Physics Engine**  
-Developed and maintained by [Steven Kight](https://github.com/StevenKight)  
-This project is part of an ongoing personal research effort to explore high-performance physics simulation through custom mathematical derivations and low-level implementation.
+**[High-Performance Physics Engine](Home)** — A research project building a physics simulation engine from first principles using C/C++, CUDA, and Fortran.  
+Developed and maintained by [Steven Kight](https://github.com/StevenKight) · Licensed under [GPL v3](https://github.com/StevenKight/Physics-Engine/blob/main/LICENSE)
 
-See the [main repository](https://github.com/StevenKight/Physics-Engine) for build instructions and source code.
-
-For more information, questions, or collaboration inquiries, please reach out via the GitHub Issues page or by email at [sgk0711@gmail.com](mailto:sgk0711@gmail.com).
+[Main Repository](https://github.com/StevenKight/Physics-Engine) · [Source Code](https://github.com/StevenKight/Physics-Engine) · Questions or research discussion: [sgk0711@gmail.com](mailto:sgk0711@gmail.com) or open a [GitHub Issue](https://github.com/StevenKight/Physics-Engine/issues)
