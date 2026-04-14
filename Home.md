@@ -1,45 +1,25 @@
-# High-Performance Physics Engine Wiki
+# High-Performance Physics Engine
 
-Welcome to the Wiki for the High-Performance Physics Engine, a research-driven project focused on high-performance computing (HPC), numerical simulation, and physical modeling.
+A research project building a physics simulation engine from first principles using C/C++, CUDA, and Fortran. Each language was chosen for what it does best. CUDA handles large parallel workloads on the GPU, Fortran handles small, tight numerical loops where it outperforms the alternatives, and C/C++ ties everything together.
 
-This Wiki is structured to provide both theoretical foundations and detailed implementation insights. It is intended for researchers, developers, and anyone interested in the mechanics of custom physics engine design using modern computing tools.
+The engine avoids prebuilt simulation libraries. Every component is derived from theory, reformulated for matrix computation, and implemented directly. The aim is full control and transparency over how physical systems are modeled and how that modeling maps to hardware.
 
-## Structure
+## What This Wiki Covers
 
-This Wiki is divided into two primary sections:
+### [Mathematical Foundations](Math‐Index)
 
-### Mathematical Foundations
+Derivations and numerical methods that underpin the engine — starting from first principles, reformulating into matrix form, and working through the computational implications. Currently covers Newtonian mechanics with more to be added as the project develops.
 
-This section covers the mathematical models, derivations, and numerical methods that underpin the engine. It includes:
+### [Code and Implementation](Code‐Index)
 
-- Formal derivations of physical laws used in simulation
-- Reformulation of scalar systems into matrix operations
-- Discussions of numerical integration techniques and stability
-- Analytical context for optimization choices
+Design and architecture of the codebase: how C++, CUDA, and Fortran are used together, how the build system is configured, and how theoretical models map to working code. Includes the simulation loop, force systems, matrix operation backends, and the Python interface.
 
-[Go to Math Section](Math‐Index)
+## Current State
 
-### Code and Implementation
+- Matrix operation suite implemented in both CUDA and Fortran backends
+- Newtonian N-body gravity with adaptive CPU/GPU routing (Fortran for ≤64 bodies, CUDA above that threshold)
+- `PhysicsObject` with Velocity Verlet integration and a top-level simulation loop
+- Python ctypes interface for driving simulations without recompiling
+- Unit test suite covering matrix operations, gravity, and integration
 
-This section explores the design and structure of the codebase, including details on:
-
-- How C++, CUDA, and Fortran are used in coordination
-- Performance-focused implementation patterns
-- GPU offloading strategies and memory considerations
-- Modular design and build configuration using CMake
-
-[Go to Code Section](Code‐Index)
-
-## About This Project
-
-The High-Performance Physics Engine is an evolving research project designed to:
-
-- Explore computational physics through hands-on derivation and implementation
-- Develop efficient, matrix-based simulations suited to GPU execution
-- Study hybrid architectures using CPU (Fortran) and GPU (CUDA) processing
-
-The engine avoids prebuilt simulation libraries in favor of direct control and experimentation. Mathematical derivations are done from first principles and reflected directly in the code structure.
-
-For an overview of the project, see the [main README](https://github.com/StevenKight/Physics-Engine/blob/main/README.md).
-
-Additional sections will be added as development progresses. For questions, feedback, or research discussion, please reach out via the main repository.
+See the [main repository](https://github.com/StevenKight/Physics-Engine) for build instructions and source.

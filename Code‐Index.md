@@ -1,45 +1,27 @@
 # Code and Implementation
 
-This section documents the design, structure, and technical implementation details of the High-Performance Physics Engine. It is intended for developers and researchers interested in the code architecture, performance strategies, and system-level decisions behind the engine.
+The engine is built across three languages, each chosen for a specific role. C/C++ handles structure, memory management, and control flow. CUDA offloads large parallel workloads to the GPU. Fortran is reserved for small, CPU-bound numerical loops where it genuinely outperforms the alternatives. No external simulation libraries are used — every component is implemented directly and tied back to the derivations in the [Math section](Math‐Index).
 
-The implementation is centered around a modular, performance-focused architecture using a combination of C/C++, CUDA, and Fortran.
+## Architecture
 
-## Contents
+**Structure** $\Rightarrow$ repository layout, CMake build configuration, and how C++, CUDA, and Fortran compile together.
 
-### 1. Project Structure and Build System
-Overview of the repository layout, build configuration using CMake, and how the system compiles across multiple languages.
+## Language Backends
 
-_(Page to be added: Code-Structure)_
+**CUDA** $\Rightarrow$ GPU kernels, memory model, cuBLAS integration, and when GPU dispatch is used.
 
-### 2. GPU Acceleration with CUDA
-Detailed explanation of how CUDA is used to offload matrix-heavy operations to the GPU, including custom kernels, cuBLAS integration, and memory handling.
+**Fortran** $\Rightarrow$ which routines are in Fortran, why, and how they link into the C++ codebase.
 
-_(Page to be added: Code-CUDA)_
+**Python** $\Rightarrow$ the ctypes interface for driving simulations from Python without recompiling.
 
-### 3. Fortran Integration
-Discussion of where and why Fortran is used, how it integrates with the C++ codebase, and which numerical routines are handled by Fortran.
+## Core Systems
 
-_(Page to be added: Code-Fortran)_
+**Simulation** $\Rightarrow$ `PhysicsObject`, `Vec3`, Velocity Verlet integration, and the `sim_run` loop.
 
-### 4. Performance Strategy and Profiling
-Covers optimization techniques, hardware considerations, and tools used to measure and improve performance, including GPU/CPU balance and bottleneck resolution.
+**Forces** $\Rightarrow$ N-body gravity implementation and the adaptive CPU/GPU routing threshold.
 
-_(Page to be added: Code-Performance)_
+**MatrixOps** $\Rightarrow$ the matrix operation suite and how the CUDA and Fortran backends are selected.
 
-## Design Philosophy
+## Validation
 
-The engine’s implementation avoids external simulation libraries to allow for full control and transparency. Every component is designed to:
-
-- Reflect theoretical formulations documented in the Math section
-- Prioritize computational efficiency and parallel execution
-- Provide a flexible base for experimentation and expansion
-
-The use of multiple languages is intentional:
-- C/C++ provides structure, memory management, and control flow.
-- CUDA handles intensive, parallelizable computations.
-- Fortran is reserved for smaller, CPU-bound routines that benefit from low-level array optimization.
-
-Each page in this section ties the implementation back to the underlying theory where appropriate.
-
----
-Return to the [Wiki Home](Home).
+**Testing** $\Rightarrow$ unit test suite coverage and the rationale behind the cases chosen.

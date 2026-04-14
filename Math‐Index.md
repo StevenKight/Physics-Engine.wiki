@@ -1,32 +1,14 @@
 # Mathematical Foundations
 
-This section of the Wiki focuses on the mathematical theory, derivations, and reformulations that guide the structure and functionality of the physics engine.
+Physical models are derived from first principles and reformulated as matrix operations suitable for GPU execution. Each topic covers the scalar derivation, the matrix reformulation, and the numerical considerations that carry through to implementation.
 
-The goal is to derive each model from first principles and restructure it in a form suitable for numerical simulation—especially matrix-based computation optimized for GPU acceleration.
+## [Motion Models](Math‐Motion)
 
-Although implementation is still in early stages, this section will document the full theoretical development as it evolves.
+Equations of motion and numerical integration schemes that apply across physical frameworks.
 
-## Topics
+## [Newtonian Mechanics](Math‐Newtonian)
 
-The following categories will eventually contain detailed derivations and explanations:
+Classical foundation for the engine. All equations are recast into matrix form to enable parallel computation where possible.
 
-### 1. Newtonian Mechanics (Classical Foundation)
-- Translating classical equations of motion into matrix form
-- Rigid body dynamics and constraint modeling
-
-[View Page](Math‐Newtonian)
-
-### More to be announced
-
-## Status
-
-The mathematics behind this project is currently in development. As derivations are completed and validated, they will be documented here with references, diagrams, and commentary.
-
-Each page will aim to:
-- Derive the concept from first principles
-- Show how it can be expressed in matrix form
-- Discuss numerical and computational considerations
-- Link directly to corresponding code (when available)
-
----
-Return to the [Wiki Home](Home).
+- [Collisions](Math‐Newtonian‐Collisions) $\Rightarrow$ elastic collision derivation using momentum and kinetic energy conservation; inelastic cases in progress
+- [Gravity](Math‐Newtonian‐Gravity) $\Rightarrow$ full N-body gravitational force derivation in scalar and matrix form, including broadcasting-based distance computation and numerical safety handling
