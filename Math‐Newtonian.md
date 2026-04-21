@@ -34,7 +34,6 @@ While classical Newtonian physics is scalar in its original form, this project a
 
 ## Topics Covered
 
-- [Motion Models](Math‐Newtonian‐Motion)
 - [Collisions](Math‐Newtonian‐Collisions)
 - [Gravity as a force computation](Math‐Newtonian‐Gravity)
 
