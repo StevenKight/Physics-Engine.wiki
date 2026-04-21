@@ -18,7 +18,7 @@ Each case will be derived independently and prepared for implementation as part 
 
 ## Relevant Topics
 
-### [Newton’s Third Law of Motion](Math‐Newtonian‐Motion)
+### [Newton’s Third Law of Motion](Math‐Motion)
 
 Newton’s Third Law states that for every action, there is an equal and opposite reaction. In the context of collisions, this means that when one body exerts a force on another during impact, the second body exerts an equal force in the opposite direction.
 
