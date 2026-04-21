@@ -163,6 +163,3 @@ Runge-Kutta methods, especially the classical 4th order Runge-Kutta (RK4), provi
 - A candidate for future improvements to increase accuracy in your simulations
 
 While not covered here, Runge-Kutta methods offer a tradeoff of greater accuracy for higher computational cost, and are useful for complex or stiff systems.
-
----
-Back to [Newtonian Overview](Math‐Newtonian).
