@@ -300,7 +300,3 @@ Where:
 - $\mathbf{PP}^T$ computes all pairwise dot products in a single matrix multiply.
 
 This avoids explicitly forming the $N \times N \times 3$ tensor $\mathbf{D}$ to compute $r^2$, replacing three outer-difference matrices with a single GEMM plus two broadcasts. Note that $\mathbf{D}$ is still required separately to compute the unit direction tensor $\hat{\mathbf{D}}_{ij}$.
-
----
-
-Back to [Newtonian Overview](Math-Newtonian).
