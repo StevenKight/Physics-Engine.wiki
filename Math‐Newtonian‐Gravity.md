@@ -1,7 +1,5 @@
 # Newtonian Gravity
 
-This section outlines the classical Newtonian model for gravitational force, which forms the basis for gravitational interactions in the engine.
-
 ## Gravitational Force Scalar Equation
 
 > **Note:** This force must be computed for every unique pair of bodies in the system. A naive implementation will result in a time complexity of approximately $O(N^2)$ at best, where $N$ is the number of bodies in the simulation.
