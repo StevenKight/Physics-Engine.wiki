@@ -35,7 +35,7 @@ $$
 
 This form is especially useful when dealing with systems where mass is not constant or when expressing impulse-based interactions.
 
-### Third Law — Action and Reaction
+### Third Law - Action and Reaction
 For every action, there is an equal and opposite reaction. If body 1 exerts a force on body 2, then body 2 simultaneously exerts a force of equal magnitude and opposite direction on body 1:
 
 $$
