@@ -98,8 +98,6 @@ Since acceleration is determined by the net force via $\vec{F}_{\text{net}} = m\
 
 In physics simulations, motion is computed step-by-step using discrete time intervals (timesteps). Because acceleration, velocity, and position are continuous quantities defined by differential equations, we use **numerical integration** methods to approximate their values over time.
 
-This section introduces common numerical integration methods used to simulate motion in Newtonian mechanics.
-
 ### Euler Integration (Explicit)
 
 Euler integration is the simplest numerical method. It updates velocity and position using the current acceleration and velocity values:
