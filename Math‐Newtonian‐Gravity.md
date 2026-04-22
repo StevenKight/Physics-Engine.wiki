@@ -185,8 +185,6 @@ Where:
 - $x$, $y$, $z$ are $N \times 1$ column vectors of the _Cartesian_ coordinates of the center of mass of all bodies.
 - $J$ is the $N \times N$ all-ones matrix and $I$ is the $N \times N$ identity matrix — $+ I$ prevents division by zero on the diagonal, and $\odot (J - I)$ zeroes those entries out in the result.
 
----
-
 ## Force Direction Vector
 
 For a direction between points in 3D space, a simple equation can be utilized:
