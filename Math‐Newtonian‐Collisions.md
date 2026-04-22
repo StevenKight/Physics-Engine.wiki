@@ -46,3 +46,79 @@ $$
 $$
 v_{B2} = \frac{2 m_A}{m_A + m_B} v_{A1} + \frac{m_B - m_A}{m_A + m_B} v_{B1}
 $$
+
+## Inelastic Collisions
+
+An inelastic collision conserves momentum but not kinetic energy — some energy is lost to deformation, heat, or sound. The degree of energy loss is captured by the coefficient of restitution $C_R$, which ranges from $0$ to $1$. A value of $1$ recovers the elastic case; a value of $0$ gives a perfectly inelastic collision where the objects stick together.
+
+The post-collision velocities are:
+
+$$
+v_a = \frac{C_R \ m_b \ (u_b - u_a) + m_a \ u_a + m_b \ u_b}{m_a + m_b}
+$$
+
+$$
+v_b = \frac{C_R \ m_a \ (u_a - u_b) + m_a \ u_a + m_b \ u_b}{m_a + m_b}
+$$
+
+Where:
+- $v_a$ is the final velocity of the first object after impact
+- $v_b$ is the final velocity of the second object after impact
+- $u_a$ is the initial velocity of the first object before impact
+- $u_b$ is the initial velocity of the second object before impact
+- $m_a$ is the mass of the first object
+- $m_b$ is the mass of the second object
+- $C_R$ is the coefficient of restitution; $C_R = 1$ gives an elastic collision, $C_R = 0$ gives a perfectly inelastic collision
+
+### Collision Force
+
+The average force exerted during a collision can be derived from the change in momentum over the collision duration:
+
+$$
+F_{avg} = \frac{\Delta p}{\Delta t} = \frac{m \Delta v}{\Delta t}
+$$
+
+Where:
+- $F_{avg}$ is the average force exerted during the collision
+- $\Delta p$ is the change in momentum
+- $\Delta t$ is the time duration of the collision
+- $m$ is the mass of the object
+- $\Delta v$ is the change in velocity
+
+The change in velocity is:
+
+$$
+\Delta v = v_f - v_i
+$$
+
+Where:
+- $v_f$ is the velocity after the collision
+- $v_i$ is the velocity before the collision
+
+### Final Form
+
+Thus, substituting:
+
+$$
+F_{avg} = \frac{m (v_f - v_i)}{\Delta t}
+$$
+
+Where:
+- $F_{avg}$ is the average force exerted during the collision
+- $m$ is the mass of the object
+- $v_f$ is the velocity after the collision
+- $v_i$ is the velocity before the collision
+
+Then $v_f$ for an object can be found through:
+
+$$
+v_f = \frac{C_R \ m_b \ (u_b - u_a) + m_a \ u_a + m_b \ u_b}{m_a + m_b}
+$$
+
+Where:
+- $v_f$ is the final velocity of the object after impact
+- $u_a$ is the initial velocity of the object before impact
+- $u_b$ is the initial velocity of the other object before impact
+- $m_a$ is the mass of the object
+- $m_b$ is the mass of the other object
+- $C_R$ is the coefficient of restitution; $C_R = 1$ gives an elastic collision, $C_R = 0$ gives a perfectly inelastic collision
