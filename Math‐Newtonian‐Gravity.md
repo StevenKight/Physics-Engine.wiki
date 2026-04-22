@@ -18,7 +18,7 @@ Where:
 
 By Newton's third law, the force on body 2 from body 1 is equal in magnitude and opposite in direction to $F_{12}$.
 
-#### Distance Calculation
+### Distance Calculation
 
 The scalar distance $r$ between two bodies is calculated from their positions in 3 dimensional space:
 
@@ -30,7 +30,7 @@ Where:
 - $x_n$, $y_n$, $z_n$ are the _Cartesian_ coordinates of the center of mass of body $n$.
 - This is the _Euclidean_ distance between the positions of the two bodies.
 
-#### Scalar Final Form
+### Scalar Final Form
 
 Substituting the distance equation directly into the force equation:
 
@@ -44,7 +44,7 @@ Where:
 - $m_1$, $m_2$ are the masses of the two bodies.
 - $x_n$, $y_n$, $z_n$ are the _Cartesian_ coordinates of the center of mass of body $n$.
 
-#### Multi-Body Case
+### Multi-Body Case
 
 In the case of more than two bodies, to calculate the net force on a single body, a computation must be done for the force between that body and every other body, then all resulting forces summed:
 
