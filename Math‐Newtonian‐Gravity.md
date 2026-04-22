@@ -108,7 +108,7 @@ Where:
 
 ##### Optimization
 
-For high performance, [**[broadcasting](https://openxla.org/xla/broadcasting)**](https://openxla.org/xla/broadcasting) can be used when subtracting matrices from themselves. Broadcasting is defined as "the process of making arrays with different shapes have compatible shapes for arithmetic operations". The formulation for subtraction can be written as:
+For high performance, **[broadcasting](https://openxla.org/xla/broadcasting)** can be used when subtracting matrices from themselves. Broadcasting is defined as "the process of making arrays with different shapes have compatible shapes for arithmetic operations". The formulation for subtraction can be written as:
 
 $$
 S = v \mathbf{1}_N^T - \mathbf{1}_N v^T
