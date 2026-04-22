@@ -4,12 +4,12 @@
 
 Newton’s Laws of Motion are the foundation of classical (Newtonian) mechanics. They describe the relationship between the forces acting on a body and the motion of that body. 
 
-### First Law - Inertia
+### First Law — Inertia
 A body at rest will remain at rest, and a body in uniform motion will continue in uniform motion unless acted upon by an external force.
 
 This law defines the concept of inertia: objects resist changes to their velocity unless a net external force is applied.
 
-### Second Law - Force and Acceleration
+### Second Law — Force and Acceleration
 At any moment in time, the total (net) force acting on a body is equal to the product of its mass and its acceleration:
 
 $$
@@ -35,7 +35,7 @@ $$
 
 This form is especially useful when dealing with systems where mass is not constant or when expressing impulse-based interactions.
 
-### Third Law - Action and Reaction
+### Third Law — Action and Reaction
 For every action, there is an equal and opposite reaction. If body 1 exerts a force on body 2, then body 2 simultaneously exerts a force of equal magnitude and opposite direction on body 1:
 
 $$
