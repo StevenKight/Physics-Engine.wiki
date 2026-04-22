@@ -1,4 +1,4 @@
-# Newtonian Motion Models
+# Motion Models and Numerical Integration
 
 ## Newton’s Laws of Motion
 
@@ -18,6 +18,8 @@ $$
 
 Where:
 - $\vec{F_{\text{net}}}$ is the total force vector acting on a body
+- $m$ is the mass of the body
+- $\vec{a}$ is the acceleration vector of the body
 
 This is the central equation governing motion in Newtonian mechanics and serves as the basis for numerical integration over discrete time steps.
 
@@ -71,7 +73,7 @@ This additive behavior is fundamental to all multi-force systems and provides th
 
 ## Kinematics: Position, Velocity, Acceleration
 
-Kinematics describes the motion of bodies without reference to the forces that cause it. In Newtonian mechanics, the motion of a body is characterized by three time-dependent vector quantities:
+Kinematics describes the motion of bodies without reference to the forces that cause it. The motion of a body is characterized by three time-dependent vector quantities:
 - **Position** $\vec{x}_{t}$
 - **Velocity** $\vec{v}_{t}$
 - **Acceleration** $\vec{a}_{t}$
@@ -89,6 +91,8 @@ Acceleration is the time derivative of velocity and, thus, the second time deriv
 $$
 \vec{a}\_{t} = \frac{d\vec{v}\_{t}}{dt} = \frac{d^2\vec{x}\_{t}}{dt^2}
 $$
+
+Since acceleration is determined by the net force via $\vec{F}_{\text{net}} = m\vec{a}$, these kinematic quantities are the quantities that numerical integration methods must evolve forward in time at each simulation step.
 
 ## Numerical Integration of Motion
 
@@ -121,7 +125,7 @@ Euler integration is suitable for simple or preliminary simulations but is gener
 Verlet integration emphasizes updating position directly and implicitly incorporates velocity by referencing previous positions and acceleration:
 
 $$
-\vec{x}\_{t + \Delta t} = 2\vec{x}\_{t} - \vec{x}\_{t} + \vec{a}\_t \Delta t^2 + \mathcal{O}(\Delta t^4)
+\vec{x}\_{t + \Delta t} = 2\vec{x}_{t} - \vec{x}_{t - \Delta t} + \vec{a}_t \Delta t^2 + \mathcal{O}(\Delta t^4)
 $$
 
 #### Advantages:
@@ -138,11 +142,11 @@ Verlet integration is widely used in molecular dynamics and particle systems for
 Velocity Verlet combines the benefits of Verlet’s stability with explicit velocity tracking:
 
 $$
-\vec{x}\_{t + \Delta t} = \vec{x}\_{t} + \vec{v}_{t} \Delta t + \frac{1}{2} \vec{a}\_{t} \Delta t^2
+\vec{x}\_{t + \Delta t} = \vec{x}_{t} + \vec{v}_{t} \Delta t + \frac{1}{2} \vec{a}_{t} \Delta t^2
 $$
 
 $$
-\vec{v}\_{t + \Delta t} = \vec{v}\_{t} + \frac{\vec{a}\_{t} + \vec{a}\_{t + \Delta t}}{2} \Delta t
+\vec{v}\_{t + \Delta t} = \vec{v}_{t} + \frac{\vec{a}_{t} + \vec{a}_{t + \Delta t}}{2} \Delta t
 $$
 
 #### Advantages:  
@@ -160,9 +164,6 @@ Runge-Kutta methods, especially the classical 4th order Runge-Kutta (RK4), provi
 
 - More computationally intensive but significantly more precise  
 - Useful for simulations with rapidly changing or stiff forces  
-- A candidate for future improvements to increase accuracy in your simulations
+- A candidate for future improvements to increase accuracy in simulations
 
 While not covered here, Runge-Kutta methods offer a tradeoff of greater accuracy for higher computational cost, and are useful for complex or stiff systems.
-
----
-Back to [Math Overview](Math‐Index).
