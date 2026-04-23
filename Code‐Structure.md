@@ -74,4 +74,4 @@ The gravity subsystem currently uses:
 - **≤ 64 bodies** → Fortran (CPU): tight-loop optimisations outperform GPU dispatch cost at this scale
 - **> 64 bodies** → CUDA (GPU): parallelism benefits exceed overhead
 
-Additional subsystems follow the same pattern with thresholds tuned to their specific computational characteristics. See [Code-Forces-Gravity](Code‐Forces‐Gravity) for the gravity threshold derivation and [Code-MatrixOps](Code‐MatrixOps) for how the routing works at the math layer.
+Additional subsystems follow the same pattern with thresholds tuned to their specific computational characteristics.
