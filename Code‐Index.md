@@ -4,7 +4,7 @@ The engine is built across three languages, each chosen for a specific role. C/C
 
 ## Architecture
 
-**Structure** $\Rightarrow$ repository layout, CMake build configuration, and how C++, CUDA, and Fortran compile together.
+[Structure](Code‐Structure) $\Rightarrow$ repository layout, CMake build configuration, and how C++, CUDA, and Fortran compile together.
 
 ## Language Backends
 
